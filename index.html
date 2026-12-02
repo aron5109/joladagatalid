@@ -2,6 +2,19 @@
 <html lang="is">
 <head>
   <meta charset="utf-8">
+  <!--
+                      _______
+                     |_______|
+                     |  o o  |
+                     |  o o  |
+                     |       |
+                     |       '~~.
+                     |  o   o    |
+                      \_________/
+  
+    Falinn glaðningur: Jólasokkurinn.
+    Gluggi númer 25 er hér, í kóðanum. Hann opnast aldrei í dagatalinu.
+  -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#4a0f17">
   <title>Jólagleði – jóladagatal starfsfólks</title>
@@ -543,6 +556,21 @@
 
     renderHero();
     letItSnow();
+    // Falinn glaðningur: kveðja í console fyrir þá sem kíkja undir húddið
+    console.log(
+      '%c' + String.raw`
+ _______
+|_______|
+|  o o  |
+|  o o  |
+|       |
+|       '~~.
+|  o   o    |
+ \_________/
+` + '\n\n%cGleðileg jól! Gluggi númer 25 er í kóðanum. Hann opnast aldrei í dagatalinu.',
+      'color:#e2b865;font-family:ui-monospace,monospace;line-height:1.25',
+      'font-size:13px',
+    );
   </script>
 </body>
 </html>
