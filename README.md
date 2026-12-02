@@ -2,7 +2,7 @@
 
 Gagnvirkt íslenskt jóladagatal með 24 gluggum. Allt er í einni skrá, `index.html`, með innbyggðu HTML, CSS og JavaScript. Engin ytri söfn, leturgerðir eða netþjónn eru notuð.
 
-Síðan sýnir aðeins hnappinn **Opna glugga dagsins**. Frá 1. til 24. desember opnar hann glugga dagsins samkvæmt íslenskum tíma (`Atlantic/Reykjavik`); fyrir 1. desember og eftir 24. desember er hnappurinn óvirkur. Aðrir gluggar eru ekki aðgengilegir. Hvaða gluggar hafa verið opnaðir er vistað í `localStorage` vafrans undir lyklinum `jolagledi-opened`.
+Hnappurinn **Opna glugga dagsins** opnar glugga dagsins samkvæmt íslenskum tíma (`Atlantic/Reykjavik`) frá 1. til 24. desember. Undir honum er **yfirlit yfir alla 24 gluggana**: liðnir dagar og dagurinn í dag eru opnir, svo hægt er að skoða glugga sem fóru framhjá manni, en framtíðardagar eru læstir. Dagurinn í dag er merktur með gylltum ramma og opnaðir gluggar verða ljósir með hak. Frá jóladegi eru allir 24 gluggarnir opnir, líka eftir áramót. Hvaða gluggar hafa verið opnaðir er vistað í `localStorage` vafrans undir lyklinum `jolagledi-opened`.
 
 Til að prófa annan dag staðbundið: `http://localhost:8000/?previewDate=2026-12-18` (virkar aðeins á localhost).
 
